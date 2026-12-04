@@ -22,7 +22,13 @@ export default async function handler(req,res){
       const cleared=await fetch(`${url}/auth/v1/admin/users/${encodeURIComponent(user.id)}`,{method:'PUT',headers:{apikey:service,Authorization:`Bearer ${service}`,'Content-Type':'application/json'},body:JSON.stringify({app_metadata:metadata})});
       if(!cleared.ok)return res.status(503).json({error:'Your password changed, but the owner’s temporary-password flag could not be cleared. Contact the owner before signing in again.'});
     }
-    setSessionCookie(res,token,3600);
+    // Sign in again with the new password so the session JWT is minted after
+    // the temporary-password app_metadata flag has been cleared.
+    const refreshed=await fetch(`${url}/auth/v1/token?grant_type=password`,{method:'POST',headers:{apikey:anon,'Content-Type':'application/json'},body:JSON.stringify({email:user.email,password})});
+    if(!refreshed.ok)return res.status(503).json({error:'Your password was updated. Return to Admin Login and sign in with the new password.'});
+    const session=await refreshed.json();
+    if(session.user?.id!==user.id||session.user?.app_metadata?.beautiful_you_force_password_change===true)return res.status(503).json({error:'Your password was updated, but account access is still marked for a reset. Contact the site owner.'});
+    setSessionCookie(res,session.access_token,session.expires_in);
     if(temporaryToken)clearTemporaryAccessCookie(res);
     return res.status(200).json({message:'Password updated. Opening the admin workspace.'});
   }catch{return res.status(503).json({error:'Password update is temporarily unavailable. Please try again.'});}
