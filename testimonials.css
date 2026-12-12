@@ -35,3 +35,14 @@
 .testimony-entry-title{max-width:700px;margin:.65rem auto 1rem;color:var(--testimony-ink);font-size:clamp(2.3rem,6vw,4.4rem);letter-spacing:-.035em;line-height:1.1}
 .testimony-final-word{margin-top:2rem!important;font-size:clamp(1.3rem,3vw,1.8rem)!important;color:var(--testimony-ink)!important}
 @media(max-width:760px){.testimony-secondary{margin-top:2.5rem;padding-top:1.25rem}}
+
+.testimony-list{display:grid;gap:3rem}
+.testimony-verbatim{max-width:900px;margin:0 auto;width:100%;padding-bottom:2.5rem;border-bottom:1px solid var(--line)}
+.testimony-verbatim .testimony-body{padding-top:2rem}
+.testimony-verbatim .testimony-body>p{font-size:1.05rem;line-height:1.8;color:var(--muted);margin:0 0 1.25rem}
+.testimony-verbatim .testimony-body h2{margin:2.3rem 0 1rem;color:var(--testimony-ink);font-size:clamp(1.7rem,3.5vw,2.5rem)}
+.testimony-source-subhead{margin:1.8rem 0 .8rem;color:var(--muted);font:italic 1.35rem/1.35 Georgia,serif}
+.testimony-letter-title{margin-top:0!important}
+.testimony-aprilee .testimony-entry-title{font-family:Georgia,serif;letter-spacing:0}
+.testimony-aprilee .testimony-byline{margin-top:1rem}
+@media(max-width:760px){.testimony-list{gap:2rem}.testimony-verbatim .testimony-body>p{font-size:1rem}}
