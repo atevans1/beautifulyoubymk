@@ -10,6 +10,7 @@
     {"source":"/partner-enquiry","destination":"/partner-enquiry.html"},
     {"source":"/donation-interest","destination":"/donation-interest.html"},
     {"source":"/resources","destination":"/resources.html"},
+    {"source":"/testimonials","destination":"/testimonials.html"},
     {"source":"/get-help","destination":"/get-help.html"},
     {"source":"/donate","destination":"/donate.html"},
     {"source":"/partner","destination":"/partner.html"},

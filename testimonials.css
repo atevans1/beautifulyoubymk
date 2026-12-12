@@ -1,0 +1,32 @@
+.testimonials-page{--testimony-ink:#203b36;--testimony-paper:#fffdf9;--testimony-sand:#f2e5d7;--testimony-gold:#b8873a}
+.testimonials-page.dark{--testimony-ink:#edf4ed;--testimony-paper:#1e312b;--testimony-sand:#2b3d35;--testimony-gold:#e5bd70}
+.testimony-shell{max-width:1060px}
+.testimony{max-width:900px;margin:0 auto}
+.testimony-hero{padding:clamp(2rem,7vw,5.5rem) clamp(1rem,6vw,5rem);text-align:center;background:var(--testimony-paper);border:1px solid var(--line);border-radius:28px}
+.testimony-hero .eyebrow{margin-bottom:.8rem}
+.testimony-kicker{margin:.1rem 0 .5rem!important;color:var(--testimony-gold)!important;font:700 clamp(1rem,2vw,1.3rem)/1 Georgia,serif;letter-spacing:.28em}
+.testimony-hero h1{max-width:700px;margin:.65rem auto 1rem;font-size:clamp(2.7rem,7vw,5.5rem)}
+.testimony-deck{max-width:650px;margin:0 auto 1.25rem;font-size:clamp(1rem,2vw,1.2rem)}
+.testimony-byline{display:flex;justify-content:center;gap:.55rem;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
+.testimony-feature-quote{max-width:700px;margin:2.3rem auto 0;padding:1.35rem 0 0;border-top:1px solid var(--line);font:italic 1.3rem/1.55 Georgia,serif;color:var(--testimony-ink)}
+.testimony-contents{display:flex;justify-content:center;gap:.55rem;flex-wrap:wrap;margin:1.6rem auto 4.5rem}
+.testimony-contents a{padding:.55rem .85rem;border:1px solid var(--line);border-radius:999px;background:var(--testimony-paper);color:var(--testimony-ink);font-size:.86rem;text-decoration:none}
+.testimony-contents a:hover,.testimony-contents a:focus-visible{border-color:var(--coral);color:var(--coral)}
+.testimony-body{max-width:730px;margin:auto}
+.testimony-section{scroll-margin-top:2rem;padding:0 0 3.6rem;margin:0 0 3.6rem;border-bottom:1px solid var(--line)}
+.testimony-section .eyebrow{margin:0 0 .8rem}
+.testimony-section h2{max-width:650px;color:var(--testimony-ink);font-size:clamp(2rem,4.3vw,3rem)}
+.testimony-section p:not(.eyebrow){font-size:1.08rem;line-height:1.85}
+.testimony-section blockquote{margin:2rem 0;padding:1.2rem 1.5rem;border-left:3px solid var(--coral);background:var(--testimony-paper);color:var(--testimony-ink);font:italic clamp(1.25rem,3vw,1.75rem)/1.55 Georgia,serif}
+.testimony-memory{padding:2.5rem;border:0;border-radius:24px;background:var(--testimony-sand)}
+.testimony-memory blockquote{background:transparent;padding:0 0 0 1.3rem}
+.testimony-close{text-align:center;border:0;margin-bottom:2rem}
+.testimony-close h2{margin:0 auto;color:var(--testimony-gold);letter-spacing:.13em}
+.testimony-close blockquote{margin:1.5rem auto;max-width:680px;background:transparent;border:0;padding:0;font-size:clamp(1.4rem,3vw,2rem)}
+.testimony-close p:not(.eyebrow){max-width:650px;margin:1rem auto}
+.testimony-note{margin:2rem 0 1rem;padding:2rem clamp(1.2rem,4vw,3rem);border-radius:22px;background:var(--testimony-ink);color:#fff}
+.testimonials-page.dark .testimony-note{background:#0e1b18}
+.testimony-note .eyebrow{color:#f0bd7f}
+.testimony-note p:not(.eyebrow){max-width:700px;color:#e2e9e4}
+.testimony-note .button{margin-top:.4rem}
+@media(max-width:760px){.testimony-hero{border-radius:20px}.testimony-contents{justify-content:flex-start;margin:1rem 0 3rem;overflow-x:auto;flex-wrap:nowrap}.testimony-contents a{flex:0 0 auto}.testimony-section{padding-bottom:2.4rem;margin-bottom:2.4rem}.testimony-memory{padding:1.3rem}.testimony-feature-quote{font-size:1.1rem}.testimony-section p:not(.eyebrow){font-size:1rem}}
