@@ -30,3 +30,8 @@
 .testimony-note p:not(.eyebrow){max-width:700px;color:#e2e9e4}
 .testimony-note .button{margin-top:.4rem}
 @media(max-width:760px){.testimony-hero{border-radius:20px}.testimony-contents{justify-content:flex-start;margin:1rem 0 3rem;overflow-x:auto;flex-wrap:nowrap}.testimony-contents a{flex:0 0 auto}.testimony-section{padding-bottom:2.4rem;margin-bottom:2.4rem}.testimony-memory{padding:1.3rem}.testimony-feature-quote{font-size:1.1rem}.testimony-section p:not(.eyebrow){font-size:1rem}}
+
+.testimony-secondary{margin-top:4rem;padding-top:2rem;border-top:1px solid var(--line)}
+.testimony-entry-title{max-width:700px;margin:.65rem auto 1rem;color:var(--testimony-ink);font-size:clamp(2.3rem,6vw,4.4rem);letter-spacing:-.035em;line-height:1.1}
+.testimony-final-word{margin-top:2rem!important;font-size:clamp(1.3rem,3vw,1.8rem)!important;color:var(--testimony-ink)!important}
+@media(max-width:760px){.testimony-secondary{margin-top:2.5rem;padding-top:1.25rem}}
