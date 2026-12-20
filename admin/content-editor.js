@@ -65,4 +65,4 @@ async function compressPhoto(file){
     return {full,thumbnail};
   }finally{bitmap.close?.();}
 }
-load().catch(e=>{list.textContent=e.message;});
+document.querySelector('#refresh-gallery')?.addEventListener('click',()=>load().then(()=>show('Gallery refreshed.')).catch(e=>show(e.message)));\nload().catch(e=>{list.textContent=e.message;});
